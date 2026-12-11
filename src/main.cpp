@@ -1,4 +1,5 @@
 #include <windows.h>
+#include <windowsx.h>
 #include <shellapi.h>
 #include <commctrl.h>
 #include <chrono>
@@ -6,7 +7,6 @@
 #include "Settings.h"
 #include "Stabilizer.h"
 
-#pragma comment(lib, "comctl32.lib")
 constexpr UINT WM_TRAY = WM_APP + 1, ID_TRAY_ENABLE = 101, ID_TRAY_SHOW = 102, ID_TRAY_EXIT = 103;
 constexpr int ID_ENABLE=200, ID_SMOOTH=201, ID_JITTER=202, ID_RESPONSE=203, ID_ADAPTIVE=204, ID_STARTUP=205, ID_DEFAULTS=206, ID_PROFILE_SAVE=207, ID_PROFILE_LOAD=208, ID_HOTKEY=209;
 

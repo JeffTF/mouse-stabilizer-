@@ -1,0 +1,4 @@
+C:/my project/mouse-stabilizer-/build/CMakeFiles/MouseStabilizer.dir
+C:/my project/mouse-stabilizer-/build/CMakeFiles/StabilizerBench.dir
+C:/my project/mouse-stabilizer-/build/CMakeFiles/edit_cache.dir
+C:/my project/mouse-stabilizer-/build/CMakeFiles/rebuild_cache.dir

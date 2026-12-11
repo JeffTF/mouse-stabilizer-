@@ -1,0 +1,9 @@
+# ninja log v7
+160	2681	8186850071917367	CMakeFiles/StabilizerBench.dir/Release/src/Stabilizer.cpp.obj	9be2a6afc3b223cb
+116	2696	8186850071479476	CMakeFiles/MouseStabilizer.dir/Release/src/Stabilizer.cpp.obj	fc4bfc0672e3f5e4
+131	3541	8186850071624466	CMakeFiles/MouseStabilizer.dir/Release/src/Settings.cpp.obj	23cdf1f38b77c77e
+144	3599	8186850071746084	CMakeFiles/StabilizerBench.dir/Release/tests/StabilizerBench.cpp.obj	cbff1acb47bb0ed5
+176	3766	8186850072076021	CMakeFiles/StabilizerBench.dir/Release/src/Settings.cpp.obj	8bc28c26be8bd653
+3767	4243	8186850107981912	Release/StabilizerBench.exe	5f61110c583003d3
+96	4603	8186850071279552	CMakeFiles/MouseStabilizer.dir/Release/src/main.cpp.obj	e5c72eb39bb53b8b
+4604	4894	8186850116354850	Release/MouseStabilizer.exe	944565369f042147

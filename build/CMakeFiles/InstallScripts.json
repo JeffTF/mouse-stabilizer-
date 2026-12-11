@@ -1,0 +1,11 @@
+{
+	"Configs" : 
+	[
+		"Debug"
+	],
+	"InstallScripts" : 
+	[
+		"C:/my project/mouse-stabilizer-/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
