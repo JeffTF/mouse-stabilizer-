@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.20)
+project(MouseStabilizer LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_executable(MouseStabilizer WIN32 src/main.cpp src/Stabilizer.cpp src/Settings.cpp)
+target_include_directories(MouseStabilizer PRIVATE src)
+target_link_libraries(MouseStabilizer PRIVATE user32 shell32 advapi32)
+add_executable(StabilizerBench tests/StabilizerBench.cpp src/Stabilizer.cpp)
+target_include_directories(StabilizerBench PRIVATE src)

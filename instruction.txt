@@ -1,0 +1,90 @@
+Build a lightweight, standalone Windows application that stabilizes physical mouse movement in real time. The application should reduce hand jitter, improve movement precision, and provide smoother cursor control while preserving the user's natural aiming and movement.
+
+This is not an aimbot. The user must remain fully responsible for all mouse movements.
+- Support Windows 10 and Windows 11.
+- Work system-wide, independently of individual applications.
+- Run in the background with minimal CPU and memory usage.
+- Process physical mouse movements in real time.
+- Reduce micro-jitter and unintended movement fluctuations.
+- Preserve intentional movement direction and total movement distance.
+- Maintain minimal input latency.
+- Support different mouse DPI settings and polling rates.
+Use C++ and native Windows APIs for performance.
+
+Input processing pipeline:
+1. Capture physical mouse movement using Windows input APIs.
+2. Calculate X/Y movement deltas and movement velocity.
+3. Pass movement through the stabilization engine.
+4. Generate corrected mouse movement.
+5. Output processed movement to Windows.
+For the initial prototype, evaluate WH_MOUSE_LL and SendInput. Prevent recursive processing of injected events and ensure original movement is not duplicated.
+
+Avoid custom kernel drivers in the initial version.
+Implement the following features:
+- Adaptive smoothing: Apply stronger smoothing to slow, precise movements and weaker smoothing to fast movements.
+- Micro-jitter reduction: Reduce small, unintended movement fluctuations without eliminating intentional micro-adjustments.
+- One Euro Filter: Use velocity-dependent filtering to balance responsiveness and stability.
+- Movement preservation: Prevent cursor drift and cumulative movement loss.
+- Fractional accumulation: Preserve subpixel movement precision.
+- Low-latency processing: Avoid unnecessary buffering, blocking operations, and artificial delays.
+Create a simple, modern control panel with:
+- Enable/disable toggle.
+- Smoothing strength slider (0–100%).
+- Micro-jitter reduction slider (0–100%).
+- Responsiveness slider (0–100%).
+- Adaptive filtering toggle.
+- Configurable keyboard shortcut.
+- Restore default settings.
+- Minimize to system tray.
+- Optional launch on Windows startup.
+- Save and load configuration profiles.
+Suggested initial settings:
+Setting	Default
+Smoothing strength	35%
+Micro-jitter reduction	15%
+Responsiveness	85%
+Adaptive filtering	Enabled
+Toggle shortcut	Ctrl + F8
+Treat these values as initial tuning parameters, not validated optimal settings.
+The application must not include:
+- Automatic aiming or target tracking.
+- Enemy or object detection.
+- Screen capture or computer vision.
+- Game memory reading or modification.
+- Automatic recoil compensation.
+- Automatic clicking.
+- Anti-cheat bypass or detection evasion.
+The application must only stabilize user-generated mouse movement.
+- Provide an emergency disable hotkey.
+- Restore normal mouse behavior when the application exits or crashes.
+- Preserve mouse buttons, scrolling, and keyboard functionality.
+- Prevent recursive input injection.
+- Avoid cursor drift, freezing, and unexpected movement.
+- Document compatibility limitations with raw-input applications.
+Create a standalone testing environment to measure:
+- Raw versus stabilized mouse movement.
+- Jitter reduction percentage.
+- Additional input latency.
+- Movement accuracy.
+- Total movement displacement.
+- Slow tracking performance.
+- Fast movement responsiveness.
+- CPU and memory usage.
+- Performance at 125, 500, 1000, 4000, and 8000 Hz polling rates where supported.
+Include visual graphs comparing raw and processed movement.
+1. Build and validate the mouse input capture prototype.
+2. Implement the stabilization engine.
+3. Implement processed mouse output.
+4. Test latency, precision, and movement preservation.
+5. Build the graphical interface.
+6. Add configuration management and system tray functionality.
+7. Perform stability and compatibility testing.
+8. Package the application as a standalone Windows executable.
+- Complete, modular C++ source code.
+- Compiled Windows executable.
+- Build instructions.
+- README documentation.
+- Configuration file.
+- Testing utility and performance results.
+- Documented limitations and known issues.
+Prioritize input responsiveness, stability, reliability, and natural mouse movement over aggressive smoothing. Validate each development phase before proceeding to the next.
